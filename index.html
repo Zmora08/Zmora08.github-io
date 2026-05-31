@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InZam</title>
+  <link rel="icon" href="/img/logo.png">
+  <link rel="stylesheet" href="/general.css">
+  <link rel="stylesheet" href="/css/1-inicio.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-image: linear-gradient(90deg, rgba(255, 255, 255, 0) 20%, rgba(0, 221, 255, 0.678) 80%, rgb(0, 89, 121) 100%),
+        url(img/fondo5.png);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      min-height: 100vh;
+      overflow-x: hidden;
+
+
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      border: solid #000 0.2rem;
+    }
+
+    header {
+      transition-duration: 0.3s;
+      background-color: #7bd3ff;
+      border-left: solid #000 0.2rem;
+      border-right: solid #000 0.2rem;
+      border-bottom: solid #000 0.2rem;
+      border-bottom-left-radius: 2rem;
+      padding: 1rem;
+      margin: 0;
+    }
+
+    header h1 {
+      transition-duration: 0.3s;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #fff;
+    }
+
+    header:hover h1 {
+      font-size: 1.2rem;
+    }
+
+
+    .contenido {
+      width: 100%;
+      flex-grow: 1; 
+      display: flex;
+      align-items: center;
+      
+
+      min-height: 120vh; 
+      padding: 3rem 0;
+    }
+
+    .contenido .contenido1 {
+      width: 100%;
+      background: linear-gradient(90deg, rgb(0, 17, 60) 10%,
+          rgba(36, 93, 172, 0.737) 35%, rgba(0, 221, 255, 0.678) 50%, rgba(255, 255, 255, 0) 90%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      padding: 1rem 0;
+    }
+
+    .contenido .contenido1 .opcion2 {
+      transition-duration: 0.3s;
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      background-color: #fff;
+      padding: 0.2rem;
+      border: solid #000 0.2rem;
+      border-radius: 0.5rem;
+    }
+
+    .contenido .contenido1 .opcion2 a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    .contenido .opcion2:hover {
+      background-color: rgb(215, 215, 215);
+      font-size: 1.8rem;
+      color: rgb(42, 254, 254);
+      box-shadow: 0 0 1rem 0.3rem rgb(185, 224, 255);
+    }
+
+    .contenido .opcion2:hover a {
+      color: rgb(0, 18, 176);
+    }
+
+    @media (min-width: 53rem) {
+      header {
+        border-bottom-left-radius: 10rem;
+        padding: 0.3rem 0.3rem 0.5rem 1rem;
+        margin-left: 40rem;
+      }
+
+      header:hover {
+        margin-left: 38rem;
+      }
+
+      header:hover h1 {
+        font-size: 1.5rem;
+      }
+
+      .contenido .contenido1 {
+        padding: 1rem 2rem;
+        justify-content: flex-start;
+      }
+    }
+
+    /* ESTILOS DEL FOOTER */
+    .site-footer {
+      background-color: #1a1a1a;
+      color: #ffffff;
+      padding: 20px 10px;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      border-top: 3px solid #333;
+      width: 100%;
+    }
+
+    .footer-content p {
+      margin: 8px 0;
+    }
+
+    .footer-link {
+      color: #4da6ff;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-link:hover {
+      color: #80bfff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <div class="nosotros">
+      <img id="logo" src="/img/logo.png" alt="">
+      <p id="nombre">In</p>
+      <p id="nombre">Zam</p>
+    </div>
+    <nav>
+      <ul id="menu">
+        <a href="/index.html">
+          <li class="menu menu1">Inicio</li>
+        </a>
+        <a href="/html/2-Registrar.html">
+          <li class="menu menu2">Registrarse</li>
+        </a>
+        <a href="/html/3-nosotros.html">
+          <li class="menu menu3">Nosotros</li>
+        </a>
+        <a href="/html/4-Problemas.html">
+          <li class="menu menu4">Problemas</li>
+        </a>
+      </ul>
+    </nav>
+  </div>
+
+  <header>
+    <h1>InZam donde la experiencia es calidad </h1>
+  </header>
+
+  <div class="contenido">
+    <div class="contenido1">
+      <div class="opcion2">
+        <a href="/html/1-inicio.html">Componentes de un pc</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; 2026 InZam. Todos los derechos reservados.</p>
+      <p>Contacto: <a href="mailto:tu-correo@gmail.com" class="footer-link">tu-correo@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+
+</html>

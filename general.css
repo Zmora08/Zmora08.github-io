@@ -1,0 +1,91 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #fff;
+}
+ 
+body{
+
+    background-color: #000000;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    flex-wrap: wrap;
+}
+.header{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background: linear-gradient(90deg,rgb(0, 17, 60) 15%, 
+    rgba(36, 93, 172, 0.737) 60%, rgba(119, 237, 255, 0.677) 100%);
+    padding: 0.6rem;
+}
+
+
+.nosotros{
+    transition-duration: 0.5s;
+    gap: 0;
+    display: flex;
+    align-items: center;
+}
+#logo{
+    width: 4vw;
+    min-width: 3vw;
+    transition-duration: 0.5s;
+}
+#nombre{
+    transition-duration: 0.5s;
+    font-weight: 700;
+    font-size: 2.5vw;
+}    
+
+.nosotros:hover{
+    gap: 0.5rem;
+}
+.nosotros:hover #logo{
+    width: 10vw;
+}
+.nosotros:hover #nombre{
+    font-size: 3vw;
+    color: rgb(183, 255, 255);
+}
+
+nav{
+    margin-left: auto;
+    margin-right: 5vw;    
+}
+#menu{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2vw;
+    list-style: none;
+}
+#menu a{
+    text-decoration: none;
+}
+.menu{
+    transition-duration: 0.3s;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+.menu:hover{
+    color: rgb(183, 255, 255);
+    font-size: 1.7rem;
+}            
+
+
+#contenido{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.3rem;
+    padding: 1.3rem;
+    width: 100%;
+}

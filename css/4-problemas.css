@@ -1,0 +1,55 @@
+.menu4 {
+    color: rgb(0, 128, 255);
+}
+form {
+    margin-top: 5rem;
+    
+    .problema {
+        gap: 1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem;
+        background-color: #fff;
+        border: solid #77f1ff 0.2rem;
+        border-radius: 1rem;
+        justify-self: center;
+        box-shadow: 0 0 3rem 0.5rem rgb(137, 176, 238);
+
+        textarea {
+            border-radius: 0.5rem;
+            background-color: rgb(174, 220, 255);
+            color: #000;
+            width: 40vw;
+            height: 30vh;
+            padding: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        textarea::placeholder {
+            transition-duration: 0.3s;
+            color: #adadad;
+            font-size: 1rem;
+        }
+
+        textarea:hover::placeholder {
+            font-size: 1.2rem;
+        }
+
+        button {
+            transition-duration: 0.3s;
+            background-color: rgb(174, 220, 255);
+            color: #adadad;
+            text-transform: uppercase;
+            font-weight: 700;
+            padding: 0.3rem;
+            font-size: 0.9rem;
+            border-radius: 0.2rem;
+        }
+
+        button:hover {
+            border-radius: 0.3rem;
+            font-size: 1.2rem;
+        }
+    }
+}

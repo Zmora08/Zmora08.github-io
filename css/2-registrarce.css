@@ -1,0 +1,53 @@
+.menu2{
+    color: rgb(0, 128, 255);
+}
+.form {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fff;
+    box-shadow: 0 0 3rem 1.2rem rgba(14, 197, 253, 0.5);
+    border: solid #000 0.1rem;
+    border-radius: 2rem;
+    padding: 1rem;
+    margin: 4rem 10rem;
+    justify-self: center;
+    align-items: center;
+    gap: 1rem;
+
+    h1,
+    input {
+        color: #000;
+    }
+
+    input {
+        transition-duration: 0.3s;
+        flex-wrap: wrap;
+        justify-content: center;
+        background-color: rgb(174, 220, 255);
+        min-width: 17.5rem;
+        height: 2rem;
+        font-size: 1em;
+    }
+
+    input::placeholder {
+        color: #868686;
+    }
+    input:hover{
+        width: 10vw;
+        font-size: 1.2rem;
+    }
+
+    button {
+        transition-duration: 0.3s;
+        background-color: rgb(174, 220, 255);
+        color: #868686;
+        border-radius: 0.5rem;
+        padding: 0.1rem;
+        font-size: 1rem;
+    }
+    button:hover{
+        font-size: 1.5rem;
+    }
+}
